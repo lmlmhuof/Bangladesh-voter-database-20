@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kea"]={"kearosoman":[3247884],"keafosar":[3938366],"keaem":[5023175,1335990,962120],"kearem":[5357919,1854201],"keaminur":[5534363],"kear":[6031758,2042079],"kearsi":[6050338],"kealom":[6091845],"kea":[6663972],"keasoraf":[8217843]};

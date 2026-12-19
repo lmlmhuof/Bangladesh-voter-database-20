@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ulk"]={"ulkurayosi":[1733384,3772796],"ulkarayosi":[5985062],"ulkorim":[6075192,694678],"ulkalid":[6723490]};

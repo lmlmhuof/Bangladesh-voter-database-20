@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:joa"]={"joamadar":[6717549],"joat":[7493045]};

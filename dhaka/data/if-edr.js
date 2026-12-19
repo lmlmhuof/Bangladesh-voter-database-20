@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:edr"]={"edru":[285586,111867,7592254],"edroyarb":[485933],"edroyar":[1909601],"edris":[3937880,2502633,1548841],"edrin":[4041821,2],"edroyard":[7997400]};

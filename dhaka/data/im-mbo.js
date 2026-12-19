@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mbo"]={"mborosoti":[644629,3766047],"mborosboti":[1113709],"mbori":[2051545],"mborodasi":[2354954],"mborobanu":[2467493,1456900],"mbopna":[2717782,881216,1429835],"mbotiyon":[3034635],"mboromala":[4473041],"mborupojan":[5028889],"mbor":[5547566],"mbobasbera":[7372892],"mborokoti":[7434561],"mborupa":[7483155],"mborgiy":[7494520]};

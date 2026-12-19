@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:atn"]={"atnapon":[550961],"atnafi":[799015],"atnabun":[989174],"atn":[1013618],"atnun":[1955252],"atnosi":[2067109,1839944],"atna":[2351720,2255107],"atnanara":[2455246],"atnabunesa":[3137925],"atnamoni":[4040385,3284758],"atnaber":[4807990],"atnabi":[5131938],"atnobin":[5397390],"atnabir":[6433445],"atnosbi":[6861510]};

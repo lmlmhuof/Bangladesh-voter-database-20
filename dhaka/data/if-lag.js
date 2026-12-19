@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lag"]={"lagu":[249247,1942468,5081039,813343],"lag":[1322183],"lagor":[1795015,662576],"laganodar":[2524768],"lagedo":[4130342],"lagina":[7663239]};

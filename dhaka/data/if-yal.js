@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yal"]={"yal":[2714337,787959,1652530],"yali":[3900403,1664935]};

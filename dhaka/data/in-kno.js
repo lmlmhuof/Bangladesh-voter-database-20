@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kno"]={"knona":[478184,55249]};

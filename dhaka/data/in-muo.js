@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:muo"]={"muoyahohida":[1468430],"muoakin":[3008537,3495713],"muoaki":[3947807],"muola":[5310612],"muo":[5414318],"muoyayed":[5930097],"muotasim":[6349443]};

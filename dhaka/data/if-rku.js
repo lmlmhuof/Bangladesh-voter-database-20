@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rku"]={"rkudbot":[2001559],"rkudu":[2438128],"rkurosed":[6548928]};

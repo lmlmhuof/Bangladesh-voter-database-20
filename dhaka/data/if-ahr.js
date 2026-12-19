@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ahr"]={"ahrimed":[4844562,1372801,372],"ahrimod":[5963545]};

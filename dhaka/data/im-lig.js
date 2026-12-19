@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lig"]={"ligom":[553143,336248,442343,1713228],"liga":[946480],"liguri":[1984385],"ligika":[2049008],"ligojan":[5981454,1486821]};

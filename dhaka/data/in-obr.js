@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:obr"]={"obrarani":[1243624],"obraham":[2027883,68810,1954992,2066388,1004961],"obriha":[2856915],"obrita":[5318755],"obri":[6441553],"obrahom":[7127712,863168],"obrayen":[7201684,7],"obrodip":[7927985]};

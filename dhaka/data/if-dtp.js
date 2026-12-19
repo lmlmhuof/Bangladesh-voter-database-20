@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dtp"]={"dtpota":[7259223]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:auf"]={"aufurul":[2508062],"aufuti":[7050940]};

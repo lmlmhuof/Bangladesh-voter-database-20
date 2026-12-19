@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:alt"]={"alt":[268488],"altap":[7487650]};

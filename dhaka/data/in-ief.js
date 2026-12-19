@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ief"]={"iefotara":[7861624]};

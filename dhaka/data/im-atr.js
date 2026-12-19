@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:atr"]={"atrieyi":[2126150,298],"atrib":[4957837],"atria":[4985237,1217642],"atrifun":[5834730],"atriafenesa":[6013241],"atri":[8237287]};

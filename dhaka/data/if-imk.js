@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:imk"]={"imkamal":[2551951],"imkan":[3845448],"imkayorul":[4883170,607708],"imkondokar":[6614737],"imkobirul":[7620362]};

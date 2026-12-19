@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kid"]={"kidon":[241415],"kidir":[1153250],"kid":[2613407,4934178],"kidora":[2919752,667],"kidhun":[3459835],"kideja":[4763522],"kidaja":[5293963],"kidonobiya":[5667401],"kidojan":[6953312,41],"kidoja":[7420557],"kidurani":[7593846],"kidoreronesa":[7875522,212]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tka"]={"tkano":[6177718,1783557]};

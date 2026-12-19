@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ine"]={"inet":[88187,100389,97759,3037],"ines":[188814],"inesaboru":[1098516],"inehar":[1676547],"ineda":[2462380],"ineja":[2599026,569704],"ineyara":[4370393],"inesa":[6662725],"inera":[6952775],"ineka":[7033416]};

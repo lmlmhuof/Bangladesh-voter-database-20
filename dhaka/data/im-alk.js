@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:alk"]={"alkanojatus":[5007961],"alkuborun":[7708920]};

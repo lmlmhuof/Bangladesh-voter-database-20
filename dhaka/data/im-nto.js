@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nto"]={"ntofi":[3264185,4852020,126],"ntofirani":[6483060]};

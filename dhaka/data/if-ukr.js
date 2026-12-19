@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ukr"]={"ukrind":[2864243]};

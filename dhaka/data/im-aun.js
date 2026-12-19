@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aun"]={"aunuri":[2024677],"auniya":[3764526],"aun":[4376268,2069756],"aundor":[5162111],"aunur":[5162208,2,2774,1309694],"aunul":[6322432]};

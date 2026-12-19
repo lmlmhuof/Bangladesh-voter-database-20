@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gjo"]={"gjor":[95028,3821942,482426,1173218,393338],"gjoda":[871164]};

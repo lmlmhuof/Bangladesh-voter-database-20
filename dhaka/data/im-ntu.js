@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ntu"]={"ntus":[4115201],"ntude":[7989109],"ntu":[8179912]};

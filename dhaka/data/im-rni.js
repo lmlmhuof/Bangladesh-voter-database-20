@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rni"]={"rniya":[921294],"rnimola":[2003957,2104460,3099153],"rni":[3562464,2973708],"rniasa":[5571782]};

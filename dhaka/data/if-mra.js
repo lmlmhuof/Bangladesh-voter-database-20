@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mra"]={"mrasau":[1564618],"mrathoya":[1813404,4272029],"mratoyu":[3932738],"mrang":[4276636,2402818],"mrakj":[6975795],"mrasathoya":[7341046],"mrari":[7341996],"mratha":[8093070]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nta"]={"ntabel":[2576829,1471477],"ntason":[4050930,47966],"ntabras":[7120791],"ntanobul":[7942994]};

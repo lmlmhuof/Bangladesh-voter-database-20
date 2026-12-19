@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:olu"]={"olu":[923069,1837535,1647576],"oluda":[1592633],"olukujaman":[1743958],"olumudin":[1882590],"olufa":[1962459],"olumina":[1983066],"olubobon":[2826113],"olulah":[4874379],"olur":[5799085],"oluin":[7917942]};

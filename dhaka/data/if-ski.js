@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ski"]={"skisbas":[1421473],"skinodar":[3802278]};

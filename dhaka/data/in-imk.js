@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:imk"]={"imke":[2055923,1729891,2078572],"imkan":[4092834],"imkamal":[5965442]};

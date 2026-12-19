@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nua"]={"nuam":[2686567,378107,2906090],"nuamul":[3064674],"nuaman":[3280402,1974315],"nuayora":[3888393]};

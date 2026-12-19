@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:teg"]={"tega":[6880721],"tegama":[7393008]};

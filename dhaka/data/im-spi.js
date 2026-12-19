@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:spi"]={"spina":[3824895,1097]};

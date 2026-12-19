@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ort"]={"ortogort":[312030],"ortobanu":[1451836],"ortoki":[5583003],"ortij":[6165749],"orton":[8040289]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hig"]={"higos":[4101354],"higadok":[6638129]};

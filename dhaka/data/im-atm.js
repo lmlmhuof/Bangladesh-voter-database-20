@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:atm"]={"atmona":[3288003],"atmot":[6242152]};

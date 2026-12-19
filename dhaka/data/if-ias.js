@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ias"]={"iasolam":[1540293,183653,1639650,972070,816746],"iasomal":[5751245]};

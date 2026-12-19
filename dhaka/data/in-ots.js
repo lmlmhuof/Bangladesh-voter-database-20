@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ots"]={"otsna":[6947316]};

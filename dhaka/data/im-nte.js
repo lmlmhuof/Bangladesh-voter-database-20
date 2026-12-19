@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nte"]={"ntesiyam":[6832981],"nteja":[7994921,865,4070]};

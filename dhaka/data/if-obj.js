@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:obj"]={"objimanj":[527250],"objoyosil":[4816788]};

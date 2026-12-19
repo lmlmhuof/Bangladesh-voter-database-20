@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rig"]={"rigel":[855067],"rigan":[870611,3693664,1648329],"rigen":[4047124],"rigo":[4250504],"rigu":[5495611]};

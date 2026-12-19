@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iad"]={"iadel":[2908517]};

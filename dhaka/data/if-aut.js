@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aut"]={"autar":[3017045],"autadujaman":[5540134],"autulah":[6329343]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:imn"]={"imnurilahi":[4158394],"imnobi":[4397578],"imnurur":[5310961],"imnur":[5954201,1618828],"imnurul":[7069630],"imnajibul":[7577156]};

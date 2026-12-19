@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dka"]={"dka":[713530,1412530,118433,123296]};

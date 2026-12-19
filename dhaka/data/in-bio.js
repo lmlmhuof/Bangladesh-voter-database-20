@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bio"]={"bioti":[2314855],"bioya":[2646556],"bioma":[4566649,2394435],"biona":[8000369]};

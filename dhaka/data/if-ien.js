@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ien"]={"ienajaman":[4158916],"ienem":[5437436],"ien":[5958561]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:esg"]={"esgomej":[7990213]};

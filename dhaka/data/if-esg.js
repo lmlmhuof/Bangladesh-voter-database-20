@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:esg"]={"esgos":[5769221]};

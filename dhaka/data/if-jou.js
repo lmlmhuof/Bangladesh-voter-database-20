@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jou"]={"jounudin":[2226301]};

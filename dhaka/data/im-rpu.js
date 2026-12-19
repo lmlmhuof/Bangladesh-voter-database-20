@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rpu"]={"rpun":[328651,7521583],"rpunima":[2315301,1741190,68129],"rpunomoni":[2914401]};

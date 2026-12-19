@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:buh"]={"buhisan":[435647],"buhidas":[493337],"buhir":[1864059],"buhul":[1963288,3339707],"buhoya":[3814150],"buhini":[4474517],"buhor":[5386509],"buhan":[5988925,871939]};

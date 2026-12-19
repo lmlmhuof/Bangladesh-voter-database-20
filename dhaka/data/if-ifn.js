@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ifn"]={"ifnur":[3466137],"ifnurudin":[6792365]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pta"]={"pta":[5351171],"ptam":[7960548]};

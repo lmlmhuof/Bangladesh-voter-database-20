@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ifk"]={"ifke":[5864384]};

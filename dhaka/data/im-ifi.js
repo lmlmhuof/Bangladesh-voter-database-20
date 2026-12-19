@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ifi"]={"ifiron":[1056077,6292824],"ifida":[5493013]};

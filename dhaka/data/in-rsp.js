@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rsp"]={"rsposita":[8008970]};

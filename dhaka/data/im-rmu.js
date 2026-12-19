@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rmu"]={"rmuseda":[1505682],"rmumu":[1548605]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ede"]={"edeliya":[397619,3700434],"eden":[1471809,369896],"edem":[3964311],"edelin":[5029729],"edeli":[5875165],"edenotina":[6150569],"edel":[8194842]};

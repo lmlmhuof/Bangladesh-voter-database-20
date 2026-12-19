@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ipt"]={"ipti":[5926215,198933],"iptiyara":[6347011]};

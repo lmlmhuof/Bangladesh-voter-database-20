@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pla"]={"plaboni":[21711,4705749,1218447,10136,1729769],"plabiya":[1951569],"plaun":[3185871],"plabon":[3444631,77],"plabojan":[6094615],"plasi":[7998043,48]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jup"]={"jupodi":[290868],"jupiron":[1760373],"jupa":[1934527],"jupaton":[2145426],"jupol":[2330746],"jupiya":[4951723,3104758],"jupo":[6563217]};

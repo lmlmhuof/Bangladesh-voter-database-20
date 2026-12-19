@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ipe"]={"ipenitoya":[3959684],"ipes":[5883660,827212]};

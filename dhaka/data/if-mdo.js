@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mdo"]={"mdom":[1168581,6369300],"mdol":[2256453,2658200,1902840]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tei"]={"teiron":[599490],"teibanu":[1331932],"tei":[1442115],"teiful":[1824449],"teifun":[1827434],"teilor":[2070033,34,11824],"teiyoba":[2862377],"teimon":[3732693],"teiji":[4988382],"teibun":[6267601],"teirun":[6806024],"teiba":[8061505]};

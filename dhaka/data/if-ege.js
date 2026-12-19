@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ege"]={"egenis":[281819],"egen":[1958250,2134337]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tka"]={"tkano":[6177718,1734129],"tkanu":[7950036]};

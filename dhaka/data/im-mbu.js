@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mbu"]={"mbula":[6405059]};

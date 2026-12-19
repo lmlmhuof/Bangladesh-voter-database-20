@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pum"]={"pumiya":[1325066,3728726],"pumanika":[6113832],"pumod":[7580702]};

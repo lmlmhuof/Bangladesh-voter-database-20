@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pne"]={"pnesa":[5191929,1881425],"pnensar":[7997643]};

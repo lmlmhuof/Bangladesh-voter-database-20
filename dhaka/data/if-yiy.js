@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yiy"]={"yiyad":[6078211]};

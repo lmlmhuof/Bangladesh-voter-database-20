@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pth"]={"pthi":[491194,1460375]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:utf"]={"utfun":[270084],"utfot":[1002194,5369519],"utfolonesa":[3529660],"utfuton":[4491038],"utfoter":[7446515],"utful":[8232137]};

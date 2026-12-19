@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:leg"]={"legobor":[1305055],"legu":[1669907,2499662,1509295],"legam":[2885951],"legari":[3295094,2,2],"legad":[6027237],"legaban":[6750066],"leg":[6755574]};

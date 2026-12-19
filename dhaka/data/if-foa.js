@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:foa"]={"foasing":[6356479]};

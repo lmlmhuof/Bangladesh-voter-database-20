@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rsi"]={"rsina":[636764],"rsi":[942982,1903172]};

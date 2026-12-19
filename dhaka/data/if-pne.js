@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pne"]={"pnegori":[1471062]};

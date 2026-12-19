@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pje"]={"pjetik":[2936228],"pjeda":[5651503,471077,1895760]};

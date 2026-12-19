@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fof"]={"fofiya":[818904],"fofiron":[1922434],"fofurun":[2521767],"fofija":[2864284],"fofirani":[3847426],"fofila":[4116909],"fofi":[5010762],"fofiton":[6072768],"fofuron":[6170223]};

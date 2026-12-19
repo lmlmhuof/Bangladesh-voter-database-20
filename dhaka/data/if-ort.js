@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ort"]={"ortom":[1488112],"ortindr":[5595044],"ortul":[7344581]};

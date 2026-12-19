@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:emu"]={"emu":[893669,2162686],"emui":[2617573],"emubarok":[3820579],"emujudin":[5546511],"emujotoba":[6289216,2],"emuktar":[6631436],"emujib":[7014395],"emujibul":[7014687],"emutaja":[8435063]};

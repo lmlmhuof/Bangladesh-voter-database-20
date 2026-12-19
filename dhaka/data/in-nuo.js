@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nuo"]={"nuosin":[1124034],"nuoyab":[1329079],"nuoyasir":[2111530,808783,3387570,740386,42419,169068,307869,3934,672611],"nuoyara":[2575808],"nuoyar":[3825760],"nuoyayora":[7079783]};

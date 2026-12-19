@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:emf"]={"emfajur":[1012088],"emfojolul":[2950066,989154,2845294,424745],"emfojole":[6153642],"emforid":[7112518],"emfosiul":[7230022],"emfojolur":[8272435]};

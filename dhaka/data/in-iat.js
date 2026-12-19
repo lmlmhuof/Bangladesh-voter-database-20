@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iat"]={"iatun":[3866093],"iat":[4392937]};

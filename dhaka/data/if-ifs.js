@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ifs"]={"ifsadulah":[7043672]};

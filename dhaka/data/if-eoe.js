@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eoe"]={"eoem":[2784227,2937382],"eoef":[8207709]};

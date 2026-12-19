@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mku"]={"mkurosid":[7411353]};

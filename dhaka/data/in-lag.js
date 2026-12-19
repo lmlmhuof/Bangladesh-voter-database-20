@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lag"]={"lagin":[342050],"lag":[1322183,14103]};

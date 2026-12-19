@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ukj"]={"ukjonu":[1523792,4460533],"ukj":[1523800,7508,4227886],"ukjeimng":[1606178],"ukjothen":[1637713],"ukjaja":[4848263],"ukjosing":[5752199],"ukjuin":[6312862],"ukjojen":[6349403],"ukjokan":[6444707],"ukjangki":[7320828]};

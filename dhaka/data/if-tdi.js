@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tdi"]={"tdir":[3929021,3527306]};

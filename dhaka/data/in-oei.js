@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:oei"]={"oeisi":[2111336],"oei":[4718966],"oeiya":[5804020],"oeis":[6981117]};

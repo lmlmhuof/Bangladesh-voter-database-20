@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:goa"]={"goas":[1280375],"goani":[2465178],"goaj":[3567558,6],"goaya":[5572718],"goasoki":[7715909]};

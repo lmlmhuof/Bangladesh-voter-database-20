@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iei"]={"ieis":[4060622,3718766]};

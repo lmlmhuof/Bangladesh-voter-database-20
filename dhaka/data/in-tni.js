@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tni"]={"tni":[5457421],"tnima":[6474296],"tnim":[7211241]};

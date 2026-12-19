@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eus"]={"eus":[3787079]};

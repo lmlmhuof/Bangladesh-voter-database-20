@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dki"]={"dki":[1628682],"dkini":[3466943,4186250]};

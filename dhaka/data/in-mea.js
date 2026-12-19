@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:mea"]={"measoraf":[1906635],"meaj":[3883665,3130741,295931,929316],"mea":[7691057,623025]};

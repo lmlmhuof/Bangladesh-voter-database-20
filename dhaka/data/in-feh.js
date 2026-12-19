@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:feh"]={"fehojan":[1416907],"fehomida":[3242447],"fehomi":[3290256],"fehomina":[4055139],"fehoma":[4072792],"fehomin":[4083494],"fehoruj":[4086441,2151688],"fehed":[4429482],"fehemi":[4804956],"fehomis":[7479811],"fehab":[7480060],"fehad":[8163702]};

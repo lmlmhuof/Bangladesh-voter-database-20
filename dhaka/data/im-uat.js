@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uat"]={"uatun":[2880283,3913835],"uat":[7403061]};

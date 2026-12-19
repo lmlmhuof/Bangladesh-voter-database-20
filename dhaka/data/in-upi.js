@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:upi"]={"upiya":[1006437,417467,232718,676043],"upindr":[1457603,328573],"upind":[1481275]};

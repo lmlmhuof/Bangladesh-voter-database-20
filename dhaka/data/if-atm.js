@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:atm"]={"atm":[3238104,201128,3084963,355801,345379,356406,667932],"atmasoraful":[6197479],"atmsayedul":[6792649],"atmrasedujaman":[7581816]};

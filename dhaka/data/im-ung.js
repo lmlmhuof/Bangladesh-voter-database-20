@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ung"]={"ungitun":[989768],"ungi":[1403803,679676,5648979],"ungiya":[5925598],"ungkuron":[6766770],"ungkoronesa":[7203417]};

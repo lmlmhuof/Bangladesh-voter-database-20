@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:als"]={"alsahadad":[1074850],"alsikodar":[3138629],"alsofik":[3295481],"alsabir":[3783624,2604],"alsayem":[3819470],"alsamos":[4456885],"alsalam":[8348624]};

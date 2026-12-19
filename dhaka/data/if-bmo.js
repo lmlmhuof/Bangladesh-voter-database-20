@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bmo"]={"bmolal":[1519883],"bmo":[7999201]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hei"]={"heikel":[1733947,4859388,1392210]};

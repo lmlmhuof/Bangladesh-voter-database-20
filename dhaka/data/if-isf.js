@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isf"]={"isfoyej":[6919104],"isfokorul":[7563880]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:efk"]={"efkim":[3841265,1890871,2685230],"efkorim":[5931439],"efkime":[6223971],"efke":[6240817,117683,923428],"efkesodhuri":[8410703]};

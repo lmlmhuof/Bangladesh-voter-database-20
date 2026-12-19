@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gia"]={"gia":[789097,68598,245962]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:amn"]={"amng":[6444711,1602192]};

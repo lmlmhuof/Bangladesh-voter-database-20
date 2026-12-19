@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ige"]={"igenosiyas":[5004285]};

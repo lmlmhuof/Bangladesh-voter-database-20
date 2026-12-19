@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:arh"]={"arhomed":[3236618]};

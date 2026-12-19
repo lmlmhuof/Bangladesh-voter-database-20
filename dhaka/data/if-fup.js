@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fup"]={"fupuyar":[662117],"fupindronath":[1632091],"fupi":[2991884]};

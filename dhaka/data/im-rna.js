@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rna"]={"rna":[784260,4198237]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:irs"]={"irsad":[166278,8163086],"irsrafil":[3115260],"irsadul":[4019691,324162],"irsa":[4384952],"irsita":[7015429],"irstofar":[7968170],"irsadur":[8121667]};

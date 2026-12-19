@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:geb"]={"gebind":[76231,69002,563212,1024609,450669],"gebindr":[683070],"gebdu":[2081970],"gebul":[2583676],"geboriyel":[4083350,3913704,2],"gebriyel":[7833945,123986,30523],"gebol":[7951612],"gebobiyel":[7998548]};

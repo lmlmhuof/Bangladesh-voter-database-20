@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bre"]={"brek":[776173,7210934],"brej":[855722,7359030],"brenard":[1257511],"bren":[1348013,2424212],"brejohori":[1457400],"brerjendr":[2112200],"brein":[3148734],"brendrolal":[4845996],"brejenondr":[5940094],"brejesbor":[6171908],"breksopod":[6573925],"bredam":[7556817],"brejobasi":[8188032]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aup"]={"aup":[6889445]};

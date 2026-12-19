@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pej"]={"pejar":[1291481,460522,2108551],"pejogor":[1587792],"peja":[2727675],"pejara":[2986176],"pejondr":[3014677],"pejor":[3617243],"pejada":[3805773],"pejarudin":[7338407]};

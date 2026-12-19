@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ank"]={"ankolos":[7077784],"ankor":[7653678]};

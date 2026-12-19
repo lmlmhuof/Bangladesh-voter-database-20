@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isj"]={"isjad":[470705,626],"isji":[5947156,7371,879643],"isjed":[6679092]};

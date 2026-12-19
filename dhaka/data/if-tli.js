@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tli"]={"tlim":[3828059,2510397]};

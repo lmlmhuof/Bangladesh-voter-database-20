@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iar"]={"iarem":[5437328],"iaroman":[6719803],"iarif":[7074901]};

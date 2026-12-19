@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:umr"]={"umra":[3196720,4787115]};

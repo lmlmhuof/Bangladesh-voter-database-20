@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:emn"]={"emnajirul":[2442074],"emnojorul":[2547696,1274446],"emnath":[3194438,2],"emnurunobi":[4782181],"emnurul":[5290330,491508,1479068,386879],"emnur":[5312316],"emnajomul":[5782609],"emnatek":[6568000],"emnobiul":[6788778]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tae"]={"taep":[542567],"taeba":[2917216,6]};

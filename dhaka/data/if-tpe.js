@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tpe"]={"tpeyara":[6155685]};

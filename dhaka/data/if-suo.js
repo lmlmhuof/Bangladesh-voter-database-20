@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:suo"]={"suor":[1844669,3010752],"suokor":[5553306]};

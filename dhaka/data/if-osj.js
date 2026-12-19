@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:osj"]={"osjoni":[1785025,677959],"osjurt":[2905651],"osjonik":[5397322],"osjut":[5992872,244244,2224841,35,952],"osjutanond":[6722049],"osjuta":[7982279]};

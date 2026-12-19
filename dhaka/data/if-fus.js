@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fus"]={"fusiyar":[372372,6266600],"fusi":[877807,1656,5466756],"fusiula":[879477],"fusen":[1421872,2474652],"fusir":[3394678],"fusiul":[4733501],"fusiudin":[5035186],"fusan":[6493358],"fusokutu":[7595359]};

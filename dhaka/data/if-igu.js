@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:igu"]={"igul":[918259,81498,4028107],"igun":[1539592]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rnr"]={"rnripendr":[5935600]};

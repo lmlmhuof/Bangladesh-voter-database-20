@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:log"]={"logna":[980771,7463428],"logn":[1568435,2297598],"logori":[1960473],"logoter":[5540775],"logojutun":[5836034],"logoni":[6839302]};

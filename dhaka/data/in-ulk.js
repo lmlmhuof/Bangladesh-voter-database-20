@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ulk"]={"ulkorim":[1878361,5136060],"ulkobir":[7035981],"ulkamoran":[7553595]};

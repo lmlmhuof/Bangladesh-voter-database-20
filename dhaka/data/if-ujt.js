@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ujt"]={"ujt":[633706,4418952]};

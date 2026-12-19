@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:geo"]={"geos":[781059],"geoyan":[1458212],"geora":[2187750],"georang":[2493413],"geoda":[3548077],"geon":[4638409],"geoyar":[6433513]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:prj"]={"prjomanik":[2026081],"prjada":[4217670,610419],"prjari":[5311194]};

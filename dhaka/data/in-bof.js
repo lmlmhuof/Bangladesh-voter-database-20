@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bof"]={"boful":[285893,6332444],"bofosana":[1758381],"bofikul":[5896774]};

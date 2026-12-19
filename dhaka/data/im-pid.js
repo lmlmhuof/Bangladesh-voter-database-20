@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pid"]={"pidu":[1007702],"pidiya":[2785689]};

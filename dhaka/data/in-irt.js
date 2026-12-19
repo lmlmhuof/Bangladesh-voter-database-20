@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:irt"]={"irtejaul":[1722435],"irtija":[2655971,2068369],"irtaja":[5306620],"irtuja":[5625153],"irteja":[6251507,825498,26732,1121734,64521],"irtefa":[6368465],"irtiya":[8075313]};

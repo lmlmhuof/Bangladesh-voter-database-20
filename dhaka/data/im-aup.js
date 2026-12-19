@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aup"]={"aupora":[1017450],"aupng":[4936579]};

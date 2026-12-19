@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aln"]={"alnur":[4114794,4089855]};

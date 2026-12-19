@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gis"]={"gisamoni":[1563956],"gisel":[7858191]};

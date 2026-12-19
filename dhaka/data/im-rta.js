@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rta"]={"rtado":[7921051]};

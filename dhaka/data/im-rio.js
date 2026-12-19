@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rio"]={"riobala":[1096049,1783,1],"riobara":[1097834],"riosa":[3840722],"riona":[4420409],"rioson":[4740345],"rioyana":[6751291],"rio":[8025464]};

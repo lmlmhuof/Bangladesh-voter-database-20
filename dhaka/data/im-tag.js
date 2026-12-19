@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tag"]={"tagatha":[259034],"taguti":[1694330],"tagiron":[2424873],"tagu":[2709488],"taga":[3012055],"tagiya":[3894246,2],"tagodiran":[3977878],"tagoti":[5026500,445807],"tagodirun":[5446561],"tagosera":[6583914],"tagorir":[7263295,2,727],"tagor":[7881765]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:klj"]={"kljoment":[285791],"kljares":[288815],"kljament":[491885,7488421,385195],"kljarens":[7911608,76,12701,539040]};

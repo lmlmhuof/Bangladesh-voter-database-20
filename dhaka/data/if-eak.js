@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eak"]={"eaker":[3140866],"eakobor":[5220034]};

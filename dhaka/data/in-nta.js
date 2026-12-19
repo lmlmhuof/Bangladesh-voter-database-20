@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:nta"]={"ntason":[4051732],"ntasi":[5899498],"nta":[6396481],"ntasiya":[6524404],"ntabras":[7120791],"ntanobul":[7942994]};

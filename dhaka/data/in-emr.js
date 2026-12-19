@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:emr"]={"emrokosana":[2442074],"emrased":[2585992],"emruhul":[3229337],"emrotali":[3903543],"emrohoman":[5231947],"emrafi":[5400684],"emrojario":[5477942],"emrabiya":[5725789],"emroson":[6220636],"emriyaj":[7000795],"emrubayat":[8276362]};

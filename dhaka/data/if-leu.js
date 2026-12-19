@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:leu"]={"leukot":[1406189],"leuja":[2312144],"leudin":[6929246]};

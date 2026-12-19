@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:imf"]={"imfatema":[4085813]};

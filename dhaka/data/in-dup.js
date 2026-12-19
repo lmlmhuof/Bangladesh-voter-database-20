@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dup"]={"dupali":[667871],"duproti":[855672],"dupotir":[1413936],"dupoti":[1789608,3793047],"duporti":[1803521],"dupol":[3559664],"dupi":[3827536,1850530],"dupolu":[4921703]};

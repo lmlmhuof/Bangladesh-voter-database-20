@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dap"]={"dapokuya":[876144],"daptori":[4016636],"dapit":[4088299],"dapadar":[4310485,1153364],"dap":[8304339]};

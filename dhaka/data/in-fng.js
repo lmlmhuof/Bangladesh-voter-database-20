@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fng"]={"fng":[4132578]};

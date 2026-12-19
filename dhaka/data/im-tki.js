@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tki"]={"tkina":[7142655]};

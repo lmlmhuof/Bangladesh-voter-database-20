@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:eng"]={"engraj":[2750708,2362475,2500720,439105],"engrejer":[3116723],"engrajun":[3348403],"engtes":[4368881],"engrajer":[5279463],"engrajenesa":[5309715],"engkana":[6490733],"engkar":[6490795],"engrej":[6499264],"engras":[7303483],"engki":[7939390],"engk":[7963461],"enges":[7984751]};

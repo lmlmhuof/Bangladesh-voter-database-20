@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:imf"]={"imfokorul":[6830701],"imferodos":[7568921],"imfiroj":[7576576]};

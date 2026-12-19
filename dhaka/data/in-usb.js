@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:usb"]={"usban":[5437058],"usbas":[7219004]};

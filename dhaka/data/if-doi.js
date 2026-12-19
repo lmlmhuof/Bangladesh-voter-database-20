@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:doi"]={"doijudin":[1043453],"doiali":[1273940],"doisir":[4116305],"doiludin":[4268357],"doij":[6605775]};

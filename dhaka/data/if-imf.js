@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:imf"]={"imfojolul":[6071688],"imfokorul":[6319975]};

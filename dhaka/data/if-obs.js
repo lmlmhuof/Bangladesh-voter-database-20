@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:obs"]={"obsah":[5256025]};

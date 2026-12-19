@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kle"]={"kleofa":[259492],"klelesona":[565718],"klesto":[1954614],"klera":[2553133,384091,779768,235738,131346,17760,2074507,2433],"klestar":[2881988],"klesotures":[2887667],"klestor":[3606117],"kleupenta":[4129642],"klemen":[4640008],"klemenitona":[7058398],"kler":[7930332],"klemenotina":[8365153]};

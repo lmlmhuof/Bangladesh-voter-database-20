@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ltk"]={"ltkar":[1052833],"ltka":[4931306],"ltkon":[6486062]};

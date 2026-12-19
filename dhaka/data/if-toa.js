@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:toa"]={"toayob":[898820,5433975],"toafik":[2578549]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:tek"]={"tekurani":[197980],"teki":[208767],"tekama":[590982,10,6744477],"teko":[647118],"tekrosiriya":[1469441],"tekari":[2528256],"teka":[3002849],"tekar":[3103989,420529,1860452,110879,2390394],"tek":[3545276,3456245],"tekaroma":[4656193],"tekasan":[6095769],"tekorani":[8215220]};

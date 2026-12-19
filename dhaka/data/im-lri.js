@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:lri"]={"lritfunesa":[2668525,729556,674588,2680661,1164508,113186],"lritfor":[4594356],"lritfun":[5701812,2391905],"lritforun":[5912053]};

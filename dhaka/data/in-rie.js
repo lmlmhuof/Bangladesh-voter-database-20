@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rie"]={"riefatema":[7283148,1650]};

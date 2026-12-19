@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:puh"]={"puholad":[24091,594887],"puhatu":[4859810,2,599527],"puhir":[6436244]};

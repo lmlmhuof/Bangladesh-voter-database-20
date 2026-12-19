@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ltp"]={"ltpor":[5310455],"ltpur":[6200928]};

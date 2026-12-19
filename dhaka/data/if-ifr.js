@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ifr"]={"ifrosid":[3995800],"ifriyajul":[5257084]};

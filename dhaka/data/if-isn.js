@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isn"]={"isnafil":[2596533,364154],"isnakil":[4942532],"isnimul":[5973705],"isnur":[6391547]};

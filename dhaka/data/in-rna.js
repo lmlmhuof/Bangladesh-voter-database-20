@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rna"]={"rnargis":[1550215],"rna":[5264381,541046],"rnagis":[7417054]};

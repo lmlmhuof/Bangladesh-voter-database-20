@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ory"]={"oryarorsi":[3844439],"oryas":[7428893],"oryajed":[7583184]};

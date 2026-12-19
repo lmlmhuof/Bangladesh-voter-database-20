@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:fem"]={"femi":[901572,6390073],"femeli":[1929728,4306769],"femila":[2776949],"femali":[2909521],"femoja":[5179914],"femida":[5585314,432],"feminatul":[6720500,2,261184],"femobala":[6939748],"femas":[8070557]};

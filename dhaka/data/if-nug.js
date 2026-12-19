@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nug"]={"nugorodi":[2245367],"nugodis":[5591858],"nugudin":[7107782]};

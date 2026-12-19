@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:opr"]={"oprotul":[1101917,2,7,61],"oprapj":[3000047],"opres":[3807928],"oprosad":[6882254]};

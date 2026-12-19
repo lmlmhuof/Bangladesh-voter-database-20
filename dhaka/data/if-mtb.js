@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mtb"]={"mtbar":[3960197]};

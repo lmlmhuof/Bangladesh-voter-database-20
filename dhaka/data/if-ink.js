@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ink"]={"inkemamun":[1957092],"inkolimulah":[3022505,2512,4030078],"inke":[3557408]};
